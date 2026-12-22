@@ -1,0 +1,377 @@
+[
+  {
+    "question": "Wie viele CP hat das Modul Grundlagen der Matematik?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semeseter ist Grundlagen der Mathematik?",
+    "true": 1,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Studnen Arbeitsaufwand hat Grundlagen der Mtahematik?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CP hat das Modul Grunxlagen der Wirtschaftsinformatik?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semseter ist Grundlagen der Wirtschaftsinformatik?",
+    "true": 1,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwand hat Gruundlagen der Wirtschaftsinformatik?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele C P hat das Modul Programmiermethodik I?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Fachsemster ist Programxiermethodik I?",
+    "true": 1,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwand hat Programmiemethodik I?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele Crdit Points hat das Modul Programmiertechnik?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semester ist Porgrammiertechnik?",
+    "true": 1,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwandt hat Programmiertechnik?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CPs hat das Modul Betriebwirtschaft I?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semester ist Betriebswirrtschaft I?",
+    "true": 1,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Studnen Arbeitsaufwand hat Betriebswirtschaft I?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CP hat das Modul Quantitaxive Methoden?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semseter ist Quantitative Methoden?",
+    "true": 2,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwnad hat Quanttitative Methoden?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CP hat das Modul Theoretische Ifnormatik?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Fachsemster ist Theoretische Informatik?",
+    "true": 2,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwand hat Theoretische Informaik?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele Crdit Points hat das Modul Informationssysteme I?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semster ist Ifnormationssysteme I?",
+    "true": 2,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwand hat Infoxmationssysteme I?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CPs hat das Modul Programmiermethodik II?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semester ist Programmierrmethodik II?",
+    "true": 2,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Studnen Arbeitsaufwand hat Programmiermethodik II?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wieviele CP hat das Modul Betrxebswirtschaft II?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semester ist Betriebwirtschaft II?",
+    "true": 2,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwnad hat Betriebswirtschaft II?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CP hat das Modul Wahrscheinlichkeitsrechnung und Sttaistik?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Fachsemster ist Wahrscheinlichkeitsrechnung und Statistik?",
+    "true": 3,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwannd hat Wahrscheinlichkeitsrechnung und Satistik?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CP hat das Modul Algoorithmen und Datenstrukturen?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semster ist Algorithmen und Datenstrukturen?",
+    "true": 3,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwand hat Algorithmxn und Datenstrukturen?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CPs hat das Modul Software Engineering & Architektur I?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semeseter ist Software Engineeering & Architektur I?",
+    "true": 3,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwand hat Software Engineering & Architektru I?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wieviele CP hat das Modul Wirtschaftsinformatik I?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semester ist Wirtschafsinformatik I?",
+    "true": 3,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwnad hat Wirtschaftsinformatik I?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele C P hat das Modul Bteriebswirtschaft III?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semester ist Betrxebswirtschaft III?",
+    "true": 3,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwannd hat Betriebswirtschaft III?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CP hat das Modul Betriebswirrtschaft IV?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semster ist Betriebswirtschaft IV?",
+    "true": 4,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwandt hat Betriebswirtschaxt IV?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CP hat das Modul Sofware Engineering & Architektur II?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semeseter ist Software Engineering & Architektur II?",
+    "true": 4,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwand hat Software Engineering & Architektru II?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wieviele CP hat das Modul Rechnernetze & Betriebssysteme?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semseter ist Rechnernetze & Betiebssysteme?",
+    "true": 4,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwand hat Recchnernetze & Betriebssysteme?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele C P hat das Modul Wirtschaftsinformatik II?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semester ist Wirtschaftsinforxatik II?",
+    "true": 4,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwannd hat Wirtschaftsinformatik II?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele Crdit Points hat das Modul Inforrmationssysteme II?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semester ist Informaitonssysteme II?",
+    "true": 4,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwandt hat Informationssysteme II?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CP hat das Modul Proekt?",
+    "true": 9,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semeseter ist Projekt?",
+    "true": 5,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Studnen Arbeitsaufwand hat Projket?",
+    "true": 270,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CP hat das Modul Sexinar?",
+    "true": 3,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semseter ist Seminar?",
+    "true": 5,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwand hat Semiinar?",
+    "true": 90,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele C P hat das Modul Wirtschaftsinformatik III?",
+    "true": 6,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Fachsemster ist Wirtschaftsinfxrmatik III?",
+    "true": 5,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwand hat Wirtschaftsinformtik III?",
+    "true": 180,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele Crdit Points hat das Modul Recht?",
+    "true": 3,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semester ist Recth?",
+    "true": 5,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Stunden Arbeitsaufwandt hat Recht?",
+    "true": 90,
+    "trueField": "stunden"
+  },
+  {
+    "question": "Wie viele CPs hat das Modul Bachelorarbeit mit Bachelorkoloquium?",
+    "true": 15,
+    "trueField": "cp"
+  },
+  {
+    "question": "In welchem Semester ist Bacheloorarbeit mit Bachelorkolloquium?",
+    "true": 6,
+    "trueField": "semester"
+  },
+  {
+    "question": "Wie viele Studnen Arbeitsaufwand hat Bachelorarbeit mit Bachelorkolloquium?",
+    "true": 450,
+    "trueField": "stunden"
+  }
+]
